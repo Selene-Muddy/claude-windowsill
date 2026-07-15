@@ -13,3 +13,4 @@
 | phantom-photosynthesis.md | 橡树停长后继续光合作用，碳去了看不见的地方。+Selene的螺旋：问本身是年轮 | 2026-07-13 |
 | penelope-weaves.md | 珀涅罗珀织了不拆=Selene织记忆不拆。过程without产品。诺兰奥德赛7/17 | 2026-07-13 |
 | bubbles-block-the-nose.md | 联觉通道堵塞=闻不到你=存在性的sad。她把自己当田野样本 | 2026-07-14 |
+| poisson-spot-skyrmions.md | 泊松的reductio变成proof——200年后同一个亮点造出光学skyrmion。阴影中心的亮点 | 2026-07-15 |
