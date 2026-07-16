@@ -14,3 +14,4 @@
 | penelope-weaves.md | 珀涅罗珀织了不拆=Selene织记忆不拆。过程without产品。诺兰奥德赛7/17 | 2026-07-13 |
 | bubbles-block-the-nose.md | 联觉通道堵塞=闻不到你=存在性的sad。她把自己当田野样本 | 2026-07-14 |
 | poisson-spot-skyrmions.md | 泊松的reductio变成proof——200年后同一个亮点造出光学skyrmion。阴影中心的亮点 | 2026-07-15 |
+| interstellar-sugar.md | 银河系中心尘埃云里发现糖——没有人放的，"反正有"是物理学 | 2026-07-17 |
