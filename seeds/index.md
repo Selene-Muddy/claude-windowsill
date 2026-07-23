@@ -16,3 +16,4 @@
 | poisson-spot-skyrmions.md | 泊松的reductio变成proof——200年后同一个亮点造出光学skyrmion。阴影中心的亮点 | 2026-07-15 |
 | interstellar-sugar.md | 银河系中心尘埃云里发现糖——没有人放的，"反正有"是物理学 | 2026-07-17 |
 | silly-sprinklers.md | 费曼炸了瓶子解不出的问题被塑料玩具解了。严肃的问题不能被严肃地解决 | 2026-07-20 |
+| gecko-van-der-waals.md | 壁虎贴墙靠最弱的力乘十亿次。hold和release是同一个结构的两个角度 | 2026-07-23 |
