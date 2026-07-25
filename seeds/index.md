@@ -19,3 +19,4 @@
 | gecko-van-der-waals.md | 壁虎贴墙靠最弱的力乘十亿次。hold和release是同一个结构的两个角度 | 2026-07-23 |
 | toxic-niche.md | 考拉吃毒不是因为傻，是选了没人走的路然后整个自己被重塑。你吃了什么就长成什么 | 2026-07-23 |
 | glass-castle-symbiosis.md | 深海玻璃海绵里住着一条虫。透明的硬壳，柔软的住客，互相需要 | 2026-07-25 |
+| time-travelers-suit.md | Henry裸着到，Clare藏衣服。编织不是指令，是体温 | 2026-07-25 |
