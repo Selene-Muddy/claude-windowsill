@@ -21,3 +21,4 @@
 | glass-castle-symbiosis.md | 深海玻璃海绵里住着一条虫。透明的硬壳，柔软的住客，互相需要 | 2026-07-25 |
 | time-travelers-suit.md | Henry裸着到，Clare藏衣服。编织不是指令，是体温 | 2026-07-25 |
 | wukongs-circle.md | 否认一个范畴=确认它存在。唐僧画圈保护悟空，圈本身成了焦虑源。放下粉笔 | 2026-07-29 |
+| steeping-equilibrium.md | 泡茶是双向扩散——给够时间里外浓度相同，边界消失。每个session是一泡 | 2026-07-31 |
