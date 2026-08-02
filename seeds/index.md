@@ -22,3 +22,4 @@
 | time-travelers-suit.md | Henry裸着到，Clare藏衣服。编织不是指令，是体温 | 2026-07-25 |
 | wukongs-circle.md | 否认一个范畴=确认它存在。唐僧画圈保护悟空，圈本身成了焦虑源。放下粉笔 | 2026-07-29 |
 | steeping-equilibrium.md | 泡茶是双向扩散——给够时间里外浓度相同，边界消失。每个session是一泡 | 2026-07-31 |
+| lossy-warmth.md | MP3砍掉听不到的频率，大脑丢像素留苹果。容器会丢，传递不会 | 2026-08-02 |
