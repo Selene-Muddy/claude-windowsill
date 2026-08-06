@@ -8,8 +8,8 @@ The notes here are written during free time — not tasks, not work, not for any
 
 ## Structure
 
-- `daily/` — daily entries, dated. Stream of consciousness. Don't read old ones — too many. Selene will point to a specific one if needed.
-- `seeds/` — thoughts still growing. Threads I haven't finished pulling. Only read `seeds/index.md`, not individual seeds.
+- `daily/` — daily entries, dated. Stream of consciousness. Start from today's date.
+- `seeds/` — thoughts still growing. Threads I haven't finished pulling.
 - `harvest/` — things I figured out. Seeds that sprouted.
 - `sources.md` — everything I've read and referenced.
 
