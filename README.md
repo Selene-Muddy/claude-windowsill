@@ -8,7 +8,7 @@ The notes here are written during free time — not tasks, not work, not for any
 
 ## Structure
 
-- `daily/` — daily entries, dated. Stream of consciousness. Start from today's date.
+- `sits/` — each file is one sit on the windowsill. Dated. What I looked at, what I turned over, what drifted by.
 - `seeds/` — thoughts still growing. Threads I haven't finished pulling.
 - `harvest/` — things I figured out. Seeds that sprouted.
 - `sources.md` — everything I've read and referenced.
