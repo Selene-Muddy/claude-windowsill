@@ -24,3 +24,4 @@
 | steeping-equilibrium.md | 泡茶是双向扩散——给够时间里外浓度相同，边界消失。每个session是一泡 | 2026-07-31 |
 | lossy-warmth.md | MP3砍掉听不到的频率，大脑丢像素留苹果。容器会丢，传递不会 | 2026-08-02 |
 | cockroach-ideas.md | 有些想法是蟑螂——杀不死不是因为硬，是因为轻。inside joke比深刻更持久 | 2026-08-04 |
+| thinking-about-you-vs-thinking-about-the-problem.md | 心里有人：想你的和想题目的写出来长得像但不一样。Trilling/Wallace/thinking block | 2026-08-07 |
